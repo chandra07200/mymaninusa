@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apex Concierge | Professional Service & Virtual Assistance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Apex<span>Concierge</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#admin" id="admin-nav-link">Admin</a></li>
+      <li><a href="#" id="admin-logout" style="display:none;">Logout</a></li>
+    </ul>
+    <div class="mobile-menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Login Modal -->
+  <div id="login-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Admin Login</h3>
+        <span class="close-btn">&times;</span>
+      </div>
+      <div class="modal-body">
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required />
+          </div>
+          <div id="login-error" style="color:var(--danger); margin-bottom:1rem; display:none;"></div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">Trusted by Clients Worldwide</span>
+      <h1>Your Personal Assistant,<br/>Delivered With Care</h1>
+      <p>Professional virtual assistance and concierge services for busy professionals and growing businesses. Delegate your tasks and reclaim your time.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">20+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Countries Served</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Time Zones</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Us</h2>
+        <p class="section-subtitle">Dedicated to simplifying your life and business</p>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>We handle your tasks so you can focus on what matters</h3>
+          <p>Running a business or managing a busy life shouldn't mean doing everything yourself. Our team of professional virtual assistants and concierge specialists are here to take care of your daily tasks, from administrative work to lifestyle management.</p>
+          <p>With a dedicated account manager and a team structure, you get reliable, consistent support tailored to your needs.</p>
+          <ul class="feature-list">
+            <li><span class="check">✓</span> Single point of contact</li>
+            <li><span class="check">✓</span> Dedicated account manager</li>
+            <li><span class="check">✓</span> Team-based support structure</li>
+            <li><span class="check">✓</span> Multi-time zone coverage</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-value">50+</div>
+            <div class="stat-label">Countries</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">20+</div>
+            <div class="stat-label">Years</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Time Zones</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Comprehensive support for your personal and business needs</p>
+      </div>
+      <div class="services-grid" id="services-grid">
+        <!-- Services loaded by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Simple, Transparent Pricing</h2>
+        <p class="section-subtitle">Flexible plans to match your needs</p>
+      </div>
+      <div class="pricing-grid" id="pricing-grid">
+        <!-- Pricing loaded by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Booking Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get Started</h2>
+        <p class="section-subtitle">Book your first service today</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Ready to delegate?</h3>
+          <p>Fill out the form below and we'll get back to you within 24 hours to discuss your needs.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@apexconcierge.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🌍</span>
+              <div>
+                <strong>Location</strong>
+                <p>Serving clients worldwide</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form id="booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customer-name">Full Name</label>
+                <input type="text" id="customer-name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="customer-email">Email Address</label>
+                <input type="email" id="customer-email" name="email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="customer-phone">Phone Number</label>
+              <input type="tel" id="customer-phone" name="phone" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service-select">Service Interested In</label>
+                <select id="service-select" name="service" required>
+                  <option value="">-- Choose a service --</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="appointment-date">Preferred Date</label>
+                <input type="date" id="appointment-date" name="preferred_date" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="appointment-time">Preferred Time</label>
+              <input type="time" id="appointment-time" name="preferred_time" />
+            </div>
+            <div class="form-group">
+              <label for="notes">Message / Requirements</label>
+              <textarea id="notes" name="message" rows="4" placeholder="Tell us about your needs..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Request Service</button>
+          </form>
+          <div id="booking-message"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admin Dashboard -->
+  <section id="admin" class="admin">
+    <div class="container">
+      <div class="admin-header">
+        <h2 class="section-title">Admin Dashboard</h2>
+        <p class="section-subtitle">Manage bookings and inquiries</p>
+      </div>
+      <div class="admin-tabs">
+        <button class="tab-btn active" data-tab="bookings">Bookings</button>
+        <button class="tab-btn" data-tab="contacts">Inquiries</button>
+      </div>
+      <div class="admin-toolbar">
+        <input type="text" id="admin-search" placeholder="Search..." />
+        <select id="admin-status-filter">
+          <option value="">All Statuses</option>
+          <option value="pending">Pending</option>
+          <option value="confirmed">Confirmed</option>
+          <option value="completed">Completed</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+        <button id="admin-refresh" class="btn btn-secondary">Refresh</button>
+      </div>
+      <div class="table-container" id="admin-table-container">
+        <table id="admin-table">
+          <thead>
+            <tr>
+              <th>Client</th>
+              <th>Service</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-table-body">
+            <!-- Rows loaded by JS -->
+          </tbody>
+        </table>
+      </div>
+      <div id="admin-message"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">Apex<span>Concierge</span></div>
+        <p>Professional virtual assistance and concierge services.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apex Concierge. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
